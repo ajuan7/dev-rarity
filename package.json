@@ -1,0 +1,10 @@
+{
+  "name": "dev-rarity",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"cd api && .\\mvnw.cmd spring-boot:run\" \"npm start --prefix web\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
